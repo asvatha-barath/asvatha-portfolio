@@ -1,21 +1,10 @@
 ---
-import Navbar from "../components/Navbar.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Asvatha Barath || Academic Portfolio</title>
-	</head>
-	<body>
-		<Navbar />
-		<main>
-	
-		</main>
-		<h1>Curriculum Vitae</h1>
-	</body>
-</html>
+<BaseLayout
+    title="Curriculum Vitae | Asvatha Barath"
+    description="Academic background, research experience, projects, and achievements."
+>
+    <h1>Curriculum Vitae</h1>
+</BaseLayout>
