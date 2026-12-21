@@ -9,8 +9,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
 
     <!-- Introduction -->
-    <section id="intro">
 
+    <section id="intro">
+    <div class="intro-content">
+        <div>
+             <p class="eyebrow">COMPUTER ENGINEERING · RESEARCH · MATHEMATICS</p>
         <h1>Asvatha Barath</h1>
 
         <p>
@@ -24,15 +27,44 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             in exploring machine-learning approaches to cryptanalysis and
             the development of secure computational systems.
         </p>
+        </div>
+      
+
+        <img
+            src="/headshot.png"
+            alt="Professional portrait of Asvatha Barath"
+            class="right-image"
+        />
+    </div>
+
+      <!----Adding links for linkedin and github -->
+        <div class="social-links">
+    <a
+        href="https://www.linkedin.com/in/asvathaBarath"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        LinkedIn ↗
+    </a>
+
+    <a
+        href="https://github.com/asvatha-barath"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        GitHub ↗
+    </a>
+</div>
+
     </section>
 
     <hr />
 
     <!-- Research Spotlight -->
     <section id="research">
-        <h2>Research Spotlight</h2>
+        <h3>Research Spotlight</h3>
 
-        <h3>AI-Assisted Cryptanalysis of Ring-LWE</h3>
+        <h4>AI-Assisted Cryptanalysis of Ring-LWE</h4>
 
         <p>
             My current research investigates machine-learning approaches
@@ -61,7 +93,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     <!-- Highlights -->
     <section id="highlights">
-        <h2>Awards + Highlights</h2>
+        <h3>Awards + Highlights</h3>
         <ul>
             <li>2026 Guy Harvey Conservation Scholar</li>
             <li>Future Wavemakers 2025 Finalist</li>
