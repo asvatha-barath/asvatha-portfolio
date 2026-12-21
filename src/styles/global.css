@@ -503,3 +503,183 @@ footer a {
         padding: 5rem 0 3rem;
     }
 }
+
+
+
+
+/* Presentation slideshow */
+.presentation-showcase {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.presentation-slideshow {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--color-surface-purple);
+}
+
+.slide {
+    display: none;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background: rgba(41, 33, 61, 0.75);
+    color: white;
+    font-size: 0.8rem;
+}
+
+/* Placeholder slides */
+.slide-placeholder {
+    background-color: var(--color-surface-purple);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.slide-placeholder.active {
+    display: flex;
+}
+
+.placeholder-content {
+    padding: 2rem;
+}
+
+.placeholder-content span {
+    color: var(--color-purple);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+}
+
+.placeholder-content h3 {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.placeholder-content p {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+/* Navigation */
+.slide-arrow {
+    position: absolute;
+    bottom: 3.5rem;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.slide-arrow.prev {
+    right: 4rem;
+}
+
+.slide-arrow.next {
+    right: 1rem;
+}
+
+.slide-counter {
+    position: absolute;
+    bottom: 4.2rem;
+    left: 1rem;
+    color: white;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+}
+
+/* Event descriptions */
+.presentation-details {
+    position: relative;
+}
+
+.slide-description {
+    display: none;
+}
+
+.slide-description.active {
+    display: block;
+}
+
+.presentation-year {
+    color: var(--color-green);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+}
+
+.presentation-details h3 {
+    font-size: 1.6rem;
+    line-height: 1.3;
+    margin: 0.8rem 0;
+}
+
+.presentation-host {
+    color: var(--color-purple);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.presentation-details p:not(.presentation-host) {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.presentation-type {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: var(--color-purple);
+    font-size: 0.8rem;
+}
+
+@media (max-width: 750px) {
+    .presentation-showcase {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+
+/* Research presentation spacing */
+.research-presentations {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    margin-top: 0;
+}
+
+.research-presentations h2 {
+    margin-bottom: 0.5rem;
+}
+
+.presentation-showcase {
+    margin-top: 1.25rem;
+}
