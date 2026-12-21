@@ -10,7 +10,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 <section class="research-intro">
     <p class="eyebrow">RESEARCH</p>
 
-    <h2>Exploring the boundaries of cryptography and computation.</h2>
+    <h2>Quick Look</h2>
 
     <p>
         Through FAU's dual-enrollment pathway, I am pursuing a
@@ -25,9 +25,17 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         machine-learning approaches to cryptanalysis and the
         development of secure computational systems.
     </p>
+
+      <nav class="research-quick-links" aria-label="Research page sections">
+        <a href="#featured-research">Featured Research</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#research-interests">Research Interests</a>
+        <a href="#research-motivation">Research Motivation</a>
+    </nav>
+    
 </section>
 
-<section class="featured-research">
+<section class="featured-research" id="featured-research">
         <p class="eyebrow">FEATURED PROJECT</p>
         <h2>AI-Assisted Cryptanalysis of Ring-LWE</h2>
 
@@ -61,7 +69,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </p>
     </section>
 
-    <section class="research-presentations">
+<section class="research-presentations" id="presentations">
     <p class="eyebrow">RESEARCH DISSEMINATION</p>
     <h2>Presentations & Conferences</h2>
 
@@ -173,7 +181,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 
 
- <section class="research-interests">
+<section class="research-interests" id="research-interests">
         <p class="eyebrow">AREAS OF INTEREST</p>
         <h2>Research Interests</h2>
 
@@ -217,7 +225,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     
    
-    <section class="research-motivation">
+   <section class="research-motivation" id="research-motivation">
         <p class="eyebrow">RESEARCH MOTIVATION</p>
         <h2>Why Cryptography?</h2>
 

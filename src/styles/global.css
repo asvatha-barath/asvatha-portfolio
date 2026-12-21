@@ -683,3 +683,36 @@ footer a {
 .presentation-showcase {
     margin-top: 1.25rem;
 }
+
+/* Research quick navigation */
+.research-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.75rem;
+}
+
+.research-quick-links a {
+    display: inline-block;
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 30px;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    font-size: 0.82rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.research-quick-links a:hover {
+    background-color: var(--color-surface-purple);
+    border-color: var(--color-purple);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section[id] {
+    scroll-margin-top: 90px;
+}
