@@ -1,10 +1,165 @@
+
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
     title="Projects | Asvatha Barath"
-    description="Engineering, software, and computational projects."
+    description="Selected engineering, environmental, and software projects."
 >
-    <h1>Projects</h1>
+
+    <section class="projects-intro">
+        <h1>Projects</h1>
+        <p>
+            A collection of projects exploring environmental engineering,
+            computational problem-solving, and secure technology.
+        </p>
+    </section>
+
+    <!-- GroveSENSE -->
+    <section class="project-feature" id="grovesense">
+        <div class="project-heading">
+            <div>
+                <p class="eyebrow">01 / ENVIRONMENTAL ENGINEERING</p>
+                <h2>GroveSENSE</h2>
+                <p class="project-subtitle">
+                    Mangrove-Inspired Coastal Defense & Localized Sensing
+                </p>
+            </div>
+
+            <span class="project-tag">Guy Harvey Conservation Scholar · 2026</span>
+        </div>
+
+        <div class="project-content">
+            <div class="project-description">
+                <p>
+                    GroveSENSE is a mangrove-inspired structural barrier
+                    proposal designed to mitigate wave height while
+                    integrating localized environmental sensing systems.
+                </p>
+
+                <p>
+                    Inspired by the natural wave-dissipating properties
+                    of mangrove prop roots, the proposed structure
+                    explores how engineered root-like elements could
+                    reduce wave energy while supporting the integration
+                    of sensors that monitor wave height, water pressure,
+                    and water depth.
+                </p>
+
+                <p>
+                    The concept also considers opportunities for
+                    mangrove seedling retention and long-term coastal
+                    restoration.
+                </p>
+
+                <p class="project-status">
+                    Project stage: Research proposal · Physical prototyping
+                    and testing proposed as future work.
+                </p>
+            </div>
+
+            <div class="project-gallery">
+                <figure>
+                    <img
+                        src="/projects/grovesense-presentation.jpeg"
+                        alt="GroveSENSE project presentation"
+                    />
+                    <figcaption>GroveSENSE project presentation</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="/projects/grovesense-recognition.JPG"
+                        alt="GroveSENSE conservation scholar recognition"
+                    />
+                    <figcaption>Guy Harvey Conservation Scholar recognition</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Wavemakers -->
+    <section class="project-feature" id="wavemakers">
+        <div class="project-heading">
+            <div>
+                <p class="eyebrow">02 / OCEAN ENGINEERING</p>
+                <h2>Future Wavemakers</h2>
+                <p class="project-subtitle">
+                    Underwater Microfiltration ROV
+                </p>
+            </div>
+
+            <span class="project-tag">Engineering Design</span>
+        </div>
+
+        <div class="project-description">
+            <p>
+                An underwater remotely operated vehicle (ROV) designed
+                to explore, analyze, and filter microplastics in marine
+                environments.
+            </p>
+
+            <p>
+                The engineering design incorporates microfiltration
+                cartridge attachments, combining underwater exploration
+                with a proposed approach to collecting and filtering
+                microplastic-contaminated water.
+            </p>
+
+            <p>
+                The project involved investigating filtration materials
+                and membrane technologies for potential use in an
+                underwater system.
+            </p>
+        </div>
+    </section>
+
+    <!-- Azure Security Scanner -->
+    <section class="project-feature" id="azure-scanner">
+        <div class="project-heading">
+            <div>
+                <p class="eyebrow">03 / SOFTWARE & CYBERSECURITY</p>
+                <h2>Azure Security Scanner</h2>
+                <p class="project-subtitle">
+                    Python-Based Cloud Security Simulation
+                </p>
+            </div>
+
+            <span class="project-tag">Python · JSON</span>
+        </div>
+
+        <div class="project-description">
+            <p>
+                An ongoing software project that simulates Azure cloud
+                resources through JSON configurations to evaluate
+                selected security settings.
+            </p>
+
+            <p>
+                The scanner examines simulated storage accounts,
+                databases, and virtual machines, checking configurations
+                such as encryption, public access, and secure boot.
+                It then generates a terminal-based report identifying
+                resources that meet the configured security criteria
+                and those requiring attention.
+            </p>
+
+            <p>
+                Inspired by my experience in the Aventusoft Cybersecurity
+                Summer Externship, this project applies cloud security
+                concepts through a practical simulation environment.
+            </p>
+
+            <a
+                class="project-link"
+                href="https://github.com/asvatha-barath/AzureSecurityScanner"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                View source code on GitHub ↗
+            </a>
+        </div>
+    </section>
+
 </BaseLayout>
